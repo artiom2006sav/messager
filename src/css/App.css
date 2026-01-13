@@ -1,0 +1,57 @@
+/* Центрируем контейнер */
+.register-container {
+  max-width: 400px;
+  margin: 0 auto;
+  margin-top: 10vh;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Заголовок */
+.register-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Поля ввода */
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 16px 18px; /* больше отступы */
+  font-size: 1.1rem;  /* крупнее текст */
+  color: #333;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.form-control:focus {
+  border-color: #0088cc;
+  box-shadow: 0 0 0 3px rgba(0,136,204,0.2);
+  outline: none;
+  background-color: #fff;
+}
+
+/* Кнопка */
+.btn-register {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #0088cc;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background .2s ease;
+}
+
+.btn-register:hover {
+  background: #006fa3;
+}

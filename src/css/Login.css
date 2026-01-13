@@ -1,0 +1,64 @@
+/* Центрируем всё содержимое */
+body {
+  display: flex;
+  justify-content: center;   /* по горизонтали */
+  align-items: center;       /* по вертикали */
+  height: 100vh;             /* вся высота окна */
+  margin: 0;
+  background: #f0f2f5;       /* светлый фон как в Telegram */
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Контейнер формы */
+.login-div {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Заголовок */
+.login-div h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Поля ввода */
+.login-div input {
+  width: 100%;
+  padding: 18px;             /* большие поля */
+  font-size: 1.1rem;         /* крупный текст */
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #f9f9f9;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.login-div input:focus {
+  border-color: #0088cc;     /* фирменный голубой Telegram */
+  box-shadow: 0 0 0 3px rgba(0,136,204,0.2);
+  outline: none;
+  background: #fff;
+}
+
+/* Кнопка */
+.login-div .btn {
+  width: 100%;
+  padding: 18px;             /* большая кнопка */
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+  background: #0088cc;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background .2s ease;
+}
+
+.login-div .btn:hover {
+  background: #006fa3;
+}
